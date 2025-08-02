@@ -1,0 +1,2 @@
+# This file ensures the historical data directory is tracked by git
+# Downloaded historical market data will be cached in this directory
